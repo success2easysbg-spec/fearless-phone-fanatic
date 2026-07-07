@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fearlessphonefanatic.com/sitemap.xml
